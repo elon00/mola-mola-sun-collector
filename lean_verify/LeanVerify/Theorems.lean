@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms mola_mola_sun_collector_reentrancy_blocked
+#print axioms mola_mola_sun_collector_underpaid_rejected
+#print axioms mola_mola_sun_collector_zero_owner_rejected
+#print axioms mola_mola_sun_collector_mint_preserves_cap
+#print axioms mola_mola_sun_collector_mint_conserves_supply_diff
+end LeanVerify
